@@ -2,7 +2,7 @@
 ## 🧠 Inside the Lab
 - 💻 Python & Coding
 - 🧪 Personal Projects
-- I Love Technology ⚙ 
+- ⚙  I Love Technology
 
 ![THECHILLBOY](assets/git-hub-banner.png)
 
